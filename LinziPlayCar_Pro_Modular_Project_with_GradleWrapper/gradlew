@@ -1,0 +1,5 @@
+#!/bin/sh
+#Wed Jul 28 17:47:51 UTC 2021
+export GRADLE_HOME=$(pwd)/gradle
+export PATH=$GRADLE_HOME/bin:$PATH
+exec "$@"
